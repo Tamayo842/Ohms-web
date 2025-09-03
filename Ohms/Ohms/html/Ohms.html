@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Document</title>
+  <base href="/" />
+
+  <!-- Google Tag Manager (placeholder) -->
+  <!-- Aquí puedes añadir GTM si es necesario -->
+
+  <!-- Estilos principales -->
+  <link rel="stylesheet" href="/css/main.css" />
+
+  <!-- Estilos adicionales -->
+  <link rel="stylesheet" href="/css/jquery.notifyBar.css" />
+  <link rel="stylesheet" href="/css/lity.css" />
+  <link rel="stylesheet" href="/css/custom.css" />
+
+  <!-- Estilos en línea (ejemplo: cookie banner) -->
+  <style>
+    .cookie-consent-banner {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(0, 0, 0, 0.95);
+      color: #fff;
+      padding: 1rem;
+      z-index: 10000;
+      display: none;
+    }
+
+    .subscribe-form {
+      background: #f4f4f4;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 400px;
+      margin: 20px auto;
+      text-align: center;
+    }
+
+    .subscribe-button {
+      background-color: #000;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 16px;
+      text-transform: uppercase;
+      transition: background-color 0.3s ease;
+    }
+
+    .subscribe-button:hover {
+      background-color: #444;
+    }
+  </style>
+</head>
+<body>
+  <!-- Contenedor principal del sitio -->
+  <div class="site-container">
+    <div class="site-content">
+      <div class="faux-body">
+        <div class="main-content-container">
+          <!-- Aquí va el contenido principal -->
+          <h1>Bienvenido al sitio</h1>
+          <p>Este es un template limpio y estructurado.</p>
+
+          <!-- Formulario de suscripción de ejemplo -->
+          <div class="subscribe-form">
+            <h2>Suscríbete</h2>
+            <input type="email" placeholder="Tu correo" />
+            <button class="subscribe-button">Suscribir</button>
+          </div>
+
+          <!-- Contenido dinámico (placeholder) -->
+          <div id="dynamic-content">
+            <!-- Los templates Mustache se pueden cargar aquí dinámicamente -->
+          </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="main-footer-container">
+          <div class="main-footer">
+            <div class="copyright">&copy; 1981–2025 High Speed Productions, Inc.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts principales -->
+  <script src="/js/lity.js"></script>
+  <script src="/js/jquery.notifyBar.js"></script>
+
+  <!-- Scripts personalizados -->
+  <script src="/js/main.js"></script>
+
+  <!-- Templates Mustache (ejemplos estructurales) -->
+  <script type="text/mustache" class="post-list-item-default">
+    <li class="post-list-item default">
+      <div class="post-date">{{{date_html}}}</div>
+      <h4 class="post-title"><a href="/{{link_url}}">{{{title_html}}}</a></h4>
+      <div class="post-description">{{{description_html}}}</div>
+    </li>
+  </script>
+
+  <script type="text/mustache" class="preview-slider-item">
+    <li class="preview-slider-list-item">
+      <a href="/{{link_url}}" class="preview-link">
+        <img class="preview-thumb" src="/{{thumb_url}}" alt="{{title}}" />
+        <span class="preview-title">{{{title_html}}}</span>
+      </a>
+    </li>
+  </script>
+
+  <!-- Inicialización de scripts (ejemplo) -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      console.log("Sitio cargado y listo");
+      // Aquí puedes añadir tu lógica personalizada
+    });
+  </script>
+</body>
+</html>

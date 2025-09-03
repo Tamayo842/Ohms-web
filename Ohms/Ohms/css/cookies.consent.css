@@ -1,0 +1,187 @@
+/* ========================================
+   BANNER Y MODAL DE COOKIES
+   Estilos basados en el código de Thrasher
+   ======================================== */
+
+/* 
+   1. Backdrop (fondo oscuro del modal)
+*/
+.preferences-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 10000;
+  display: none;
+}
+
+/* 
+   2. Banner principal de cookies (abajo)
+*/
+.cookie-consent-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.95);
+  color: #fff;
+  padding: 1rem;
+  z-index: 10001;
+  display: none; /* Oculto por defecto */
+  font-size: 0.9rem;
+}
+
+.cookie-consent-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.cookie-consent-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.cookie-consent-text p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.cookie-consent-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.cookie-btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.accept-all {
+  background: #fff;
+  color: #000;
+}
+
+.customize {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+}
+
+/* 
+   3. Modal de preferencias de cookies
+*/
+.cookie-preferences {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  max-width: 600px;
+  width: 90%;
+  z-index: 10002;
+  display: none;
+}
+
+.cookie-preferences h3 {
+  margin-top: 0;
+  color: #000;
+  font-size: 1.3rem;
+}
+
+.cookie-preferences p {
+  color: #555;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.cookie-category {
+  margin: 1rem 0;
+}
+
+.cookie-category label {
+  display: inline !important;
+  margin-left: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+.cookie-category input[type="checkbox"] {
+  transform: scale(1.2);
+  accent-color: #000;
+}
+
+.cookie-category p {
+  margin-top: 0.3rem;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+/* 
+   4. Botón de guardar preferencias
+*/
+.save-preferences {
+  background: #000;
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  float: right;
+}
+
+.save-preferences:hover {
+  background: #333;
+}
+
+/* 
+   5. Clase para ocultar elementos
+*/
+.hidden {
+  display: none !important;
+}
+
+/* 
+   6. Responsive: Ajustes para móviles
+*/
+@media (max-width: 768px) {
+  .cookie-consent-content,
+  .cookie-preferences {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cookie-consent-buttons,
+  .cookie-category {
+    justify-content: center;
+  }
+
+  .accept-all,
+  .customize,
+  .save-preferences {
+    width: 100%;
+    text-align: center;
+  }
+
+  .cookie-consent-buttons {
+    gap: 0.5rem;
+  }
+
+  .cookie-consent-buttons .customize {
+    margin-top: 0.5rem;
+  }
+}
